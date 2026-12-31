@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio BUT2 GEII</title>
+<meta name="claude:search" content="Portfolio étudiant BUT2 GEII : projets, auto-évaluations et CV.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f1ea;--card:#fffdf8;--ink:#10241c;--mute:#52665d;--line:#cfd6cb;--pcb:#0f4c3a;--cu:#b8622b;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c1914;--card:#12261e;--ink:#e9f1ea;--mute:#a4b8ad;--line:#294438;--cu:#e5975e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c1914;--card:#12261e;--ink:#e9f1ea;--mute:#a4b8ad;--line:#294438;--cu:#e5975e;color-scheme:dark}
+*{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15;margin:0 0 12px}h1{font-size:clamp(2.4rem,10vw,4rem)}h2{font-size:1.9rem;border-left:8px solid var(--cu);padding-left:12px}h3{font-size:1.25rem}a{color:inherit}.m{color:var(--mute)}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--pcb);color:#fff;display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding:14px 18px}
+nav.top a{text-decoration:none;font-weight:600}
+header{background:var(--pcb);color:#fff;padding:40px 18px 48px;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:28px 28px}
+header>div,main{max-width:860px;margin:auto}
+.tag{font-weight:600;color:#f2b183}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a,.btn{display:inline-block;border:2px solid currentColor;padding:7px 16px;text-decoration:none;font-weight:600;margin:0 6px 10px 0}
+main{padding:8px 18px 60px}section{margin-top:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pr,.card,article{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--cu);padding:20px}
+.pr p{margin:0}article{margin-bottom:14px}li{margin-bottom:6px}
+.card img{margin-bottom:6px}
+footer{text-align:center;padding:24px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header id="accueil"><div>
+<p class="tag">BUT GEII, 2ᵉ année, parcours ESE</p>
+<h1 id="nom"></h1>
+<p id="intro"></p><p id="objectif"></p>
+<div class="links"><a href="mailto:camarakarounga1@gmail.com">E-mail</a><a href="https://www.linkedin.com/in/karounga-camara-98645b435" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Karounga95" target="_blank" rel="noopener">GitHub</a></div>
+</div></header>
+<nav class="top"><a href="#projets-s">Projets</a><a href="#auto-evaluation">Auto-évaluation</a><a href="#cv">CV</a></nav>
+<main>
+<section id="projets-s"><h2>Mes projets</h2><div id="projets" class="grid"></div></section>
+<section id="auto-evaluation"><h2>Feuilles d’auto-évaluation</h2><p>Consultez mes fiches ci-dessous ou téléchargez le PDF.</p><div class="card"><h3>Fiches d’auto-évaluation — BUT2 (2026/2027)</h3><a class="btn" href="docs/auto-evaluation.pdf" target="_blank">Ouvrir</a><a class="btn" href="docs/auto-evaluation.pdf" download>Télécharger (PDF)</a><a href="docs/fiche-1.jpg" target="_blank"><img src="docs/fiche-1.jpg" alt="Fiche d’auto-évaluation Concevoir" style="display:block;width:100%;margin-top:14px;border-radius:12px;border:1px solid var(--line)"></a><a href="docs/fiche-2.jpg" target="_blank"><img src="docs/fiche-2.jpg" alt="Fiche d’auto-évaluation Vérifier" style="display:block;width:100%;margin-top:14px;border-radius:12px;border:1px solid var(--line)"></a><a href="docs/fiche-3.jpg" target="_blank"><img src="docs/fiche-3.jpg" alt="Fiche d’auto-évaluation Maintenir" style="display:block;width:100%;margin-top:14px;border-radius:12px;border:1px solid var(--line)"></a><a href="docs/fiche-4.jpg" target="_blank"><img src="docs/fiche-4.jpg" alt="Fiche d’auto-évaluation Implanter" style="display:block;width:100%;margin-top:14px;border-radius:12px;border:1px solid var(--line)"></a></div></section>
+<section id="cv"><h2>Mon CV</h2><p>Consultez mon CV ci-dessous ou téléchargez-le en PDF.</p><div class="card"><h3>Mon CV</h3><a class="btn" href="docs/cv.pdf" target="_blank">Ouvrir</a><a class="btn" href="docs/cv.pdf" download>Télécharger (PDF)</a><img src="docs/cv.jpg" alt="CV de Karounga CAMARA" style="display:block;width:100%;border-radius:12px;border:1px solid var(--line)"></div></section>
+</main>
+<footer>© 2026 Karounga CAMARA</footer>
+<script>
+// ===== À MODIFIER : tout le contenu du site est ici =====
+const moi={
+nom:"Karounga CAMARA",
+intro:"Étudiant en BUT2 Génie électrique et informatique industrielle (GEII), IUT de Cergy-Pontoise, site de Neuville.",
+objectif:"Je recherche un stage ou une alternance en électronique et informatique.",
+contact:"camarakarounga1@gmail.com"
+};
+const projets=[
+["Enregistrement vocal","Projet de SAE en ESE autour de l’enregistrement de la voix."],
+["Planche connectée","Conception d’une planche connectée intégrant plusieurs capteurs."],
+["Carte multimètre","Conception d’une carte : voltmètre, ohmmètre et traceur de caractéristiques."],
+["Carte de mesure environnementale","Acquisition et mesure de la luminosité et de la température."],
+["TP FPGA en VHDL","Serrure électronique et fréquencemètre numérique sous Quartus II, carte DE1 (Cyclone II)."]
+];
+// ===== Affichage =====
+const $=id=>document.getElementById(id);
+for(const k of ["nom","intro","objectif"])$(k).textContent=moi[k];
+$("projets").innerHTML=projets.map(([t,d])=>`<div class="pr"><h3>${t}</h3><p>${d}</p></div>`).join("");
+</script>
+</body>
+</html>
